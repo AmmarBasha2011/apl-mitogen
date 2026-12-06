@@ -1,0 +1,20 @@
+{
+  "name": "mitogen",
+  "package": "mitogen",
+  "version": "1.0.0",
+  "title": "مكتبة mitogen — مكتبة ansible_mitogen للغة APL للغة APL",
+  "description": "مكتبة ansible_mitogen للغة APL. كلمات عربية للغة APL تلف حزمة ansible_mitogen.",
+  "entry": "mitogen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mitogen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mitogen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mitogen"
+}
